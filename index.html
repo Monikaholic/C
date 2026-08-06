@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f1e7">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="description" content="随笔点评 —— 个人随笔创作、存储与点评小工具">
+  <title>随笔点评</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar" id="topbar"></header>
+  <main id="app" class="app"></main>
+  <nav class="tabbar" id="tabbar">
+    <a href="#/" class="tab" data-tab="library"><span class="tab-ico">📚</span><span class="tab-label">作品</span></a>
+    <a href="#/archive" class="tab" data-tab="archive"><span class="tab-ico">📰</span><span class="tab-label">专栏</span></a>
+    <a href="#/inspiration" class="tab" data-tab="inspiration"><span class="tab-ico">💡</span><span class="tab-label">灵感</span></a>
+    <a href="#/stats" class="tab" data-tab="stats"><span class="tab-ico">📊</span><span class="tab-label">统计</span></a>
+    <a href="#/settings" class="tab" data-tab="settings"><span class="tab-ico">⚙️</span><span class="tab-label">设置</span></a>
+  </nav>
+  <script src="./vendor/jszip.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
